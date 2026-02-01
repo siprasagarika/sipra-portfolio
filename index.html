@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sipra Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    :root {
+      --beige: #B8A99A;
+      --wine: #6F1D1B;
+      --wine-soft: #5A2A27;
+      --dark: #2b2b2b;
+    }
+
+    body {
+      background: linear-gradient(135deg, #B8A99A, #AFA18F);
+      color: var(--dark);
+      overflow-x: hidden;
+    }
+
+    /* ===== HEART BACKGROUND (FIXED) ===== */
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .bg span {
+      position: absolute;
+      font-size: 18px;
+      opacity: 0.35;
+      animation: float 20s linear infinite;
+    }
+
+    .bg span:nth-child(odd) { color: #C06C84; }
+    .bg span:nth-child(even) { color: #6F5E53; }
+
+    .bg span:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .bg span:nth-child(2) { left: 25%; animation-delay: 4s; }
+    .bg span:nth-child(3) { left: 40%; animation-delay: 8s; }
+    .bg span:nth-child(4) { left: 60%; animation-delay: 2s; }
+    .bg span:nth-child(5) { left: 75%; animation-delay: 6s; }
+    .bg span:nth-child(6) { left: 90%; animation-delay: 10s; }
+
+    @keyframes float {
+      from { top: 110%; }
+      to { top: -10%; }
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      background: rgba(184,169,154,0.9);
+      z-index: 10;
+    }
+
+    header h2 { color: var(--wine); }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    nav a:hover { color: var(--wine); }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 120px 60px;
+      min-height: 100vh;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      color: var(--wine);
+    }
+
+    .role {
+      font-size: 22px;
+      margin-top: 10px;
+      height: 30px;
+      color: var(--wine-soft);
+      position: relative;
+    }
+
+    .role span {
+      position: absolute;
+      opacity: 0;
+      animation: roleFade 6s infinite;
+    }
+
+    .role span:nth-child(1) { animation-delay: 0s; }
+    .role span:nth-child(2) { animation-delay: 2s; }
+    .role span:nth-child(3) { animation-delay: 4s; }
+
+    @keyframes roleFade {
+      0%,100% { opacity: 0; }
+      20%,40% { opacity: 1; }
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: var(--wine);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+
+    .hero-img img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--wine);
+      animation: photoFloat 4s ease-in-out infinite;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+
+    @keyframes photoFloat {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* ===== ABOUT ===== */
+    .about-text {
+      max-width: 800px;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects p {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-text { margin-bottom: 15px; }
+
+    .contact-info p {
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-img { margin-top: 40px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- BACKGROUND HEARTS -->
+<div class="bg">
+  <span>💗</span>
+  <span>❀</span>
+  <span>💖</span>
+  <span>✧</span>
+  <span>💗</span>
+  <span>❁</span>
+  <span>💞</span>
+</div>
+<!-- FLOATING HEARTS BACKGROUND -->
+<div class="bg">
+  <span>💗</span>
+  <span>❀</span>
+  <span>💖</span>
+  <span>✧</span>
+  <span>💞</span>
+  <span>❁</span>
+</div>
+
+
+
+
+<!-- HEART BACKGROUND -->
+<div class="bg">
+  <span>💗</span><span>❀</span><span>💖</span>
+  <span>✧</span><span>💞</span><span>❁</span>
+</div>
+
+<!-- NAVBAR -->
+<header>
+  <h2>Sipra Sagarika</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Hello, I am Sipra 👋</h1>
+    <div class="role">
+      <span>Java Developer</span>
+      <span>UI/UX Designer</span>
+      <span>Coder</span>
+    </div>
+    <a href="assets/Sipra_CV.pdf" download class="btn">Download CV</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="assets/profile.jpg" alt="Sipra Photo" />
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I am <strong>Sipra Sagarika</strong>, a <strong>Java Developer</strong> and
+    <strong>MCA student at DRIEMS University, Jajpur</strong>. My core skill is
+    <strong>Java</strong>, with experience in OOP, Data Structures, JDBC, and
+    web technologies like HTML, CSS, and JavaScript. I enjoy building clean,
+    user-friendly, and practical applications.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-container">
+
+    <!-- Project 1 -->
+    <a href="https://github.com/siprasagarika/ONLINE-EXAMINATION-SYSTEM"
+       target="_blank"
+       class="project-card">
+      <img src="assets/exam.png" alt="Online Examination System">
+      <h3>Online Examination System</h3>
+      <p>
+        A Java-based system to manage online exams, evaluation, and performance
+        tracking efficiently.
+      </p>
+      <span>View on GitHub →</span>
+    </a>
+
+    <!-- Project 2 -->
+    <a href="https://github.com/siprasagarika/ADRUINO-BASED-WATER-TRASH-COLLECTOR"
+       target="_blank"
+       class="project-card">
+      <img src="assets/arduino.png" alt="Arduino Trash Collector">
+      <h3>Arduino-Based Water Trash Collector</h3>
+      <p>
+        An IoT project using Arduino to collect floating waste from water bodies
+        for environmental protection.
+      </p>
+      <span>View on GitHub →</span>
+    </a>
+
+    <!-- Project 3 -->
+    <a href="https://github.com/your-username/jungle-survival.git"
+       target="_blank"
+       class="project-card">
+      <img src="assets/jungle.png" alt="Jungle Survival Game">
+      <h3>Jungle Survival Game</h3>
+      <p>
+        A survival-based game focused on gameplay logic, environment interaction,
+        and user experience.
+      </p>
+      <span>View on GitHub →</span>
+    </a>
+
+    <!-- Project 4 -->
+    <a href="https://github.com/siprasagarika/EMAIL-MESSAGE-NOTIFICATION-TO-WHATSAPP"
+       target="_blank"
+       class="project-card">
+      <img src="assets/whatsapp.png" alt="Email to WhatsApp Notification">
+      <h3>Email to WhatsApp Notification</h3>
+      <p>
+        A notification system that forwards important email alerts directly
+        to WhatsApp.
+      </p>
+      <span>View on GitHub →</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <h2>Get in Touch</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+</body>
+</html>
+    
